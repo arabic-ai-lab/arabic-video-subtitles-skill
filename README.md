@@ -41,7 +41,7 @@ claude --plugin-dir /path/to/arabic-subtitling-guidelines
 claude plugin marketplace add arabic-ai-lab/arabic-video-subtitles-skill
 
 # Install the plugin
-claude plugin install arabic-subtitling@arabic-ai-lab/arabic-video-subtitles-skill
+claude plugin install arabic-subtitling@arabic-video-subtitles-skill
 ```
 
 #### Available Slash Commands in Claude Code:
