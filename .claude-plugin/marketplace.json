@@ -1,0 +1,14 @@
+{
+  "name": "arabic-video-subtitles-skill",
+  "owner": {
+    "name": "Arabic AI Lab",
+    "url": "https://github.com/arabic-ai-lab"
+  },
+  "plugins": [
+    {
+      "name": "arabic-subtitling",
+      "source": "./",
+      "description": "Arabic subtitling and SDH guidelines (Netflix TTSG) with automated QC."
+    }
+  ]
+}
